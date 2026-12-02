@@ -35,6 +35,23 @@ the WhatsApp consultation button, which is prefilled with their score.
 Keep `site/.image-slots.state.json` (`{}`) — the image runtime fetches it on boot and logs a 404 if
 it is missing.
 
+## Technology Solutions (Start · Optimise · Integrate)
+
+Rebuilt in the site's branding from the client's Lovable concept (grow-stage-tech-compass.lovable.app). Plain HTML pages
+styled by `insights/article.css` + `solutions/solutions.css`:
+
+- `site/solutions/`: landing page (pathways, stage-finder teaser, "we grow with you")
+- `site/solutions/start/`, `optimise/`, `integrate/`: one page per pathway (signs, solutions, outcomes, next stage)
+- `site/solutions/find-your-stage/`: 3-question stage finder. Yes = 2, Somewhat = 1, No = 0; the highest score wins
+  and ties go to the earlier stage. The stage data for the results screen is the `STAGES` object in the page script.
+  If you change a pathway's solutions, update them there too.
+- `site/contact/`: consultation form. It's emailed through Web3Forms with the same key as the assessment, and
+  `?stage=start|optimise|integrate` preselects the stage.
+
+The stage colours are three steps of the brand teal (`.stage-start` / `.stage-optimise` / `.stage-integrate` in
+`solutions.css`). Images: `uploads/growth-hero.jpg`, `uploads/stage-*.jpg`. The home page has a `#solutions` section,
+and every nav/footer has a "Solutions" link. "Contact" now goes to `/contact/`.
+
 ## Insights articles
 
 Articles live at `site/insights/<slug>/index.html` with a listing at `site/insights/index.html`; all share
