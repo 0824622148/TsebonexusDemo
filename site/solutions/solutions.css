@@ -117,7 +117,7 @@
 .tn-stage-grid .aud { margin: 24px 0 0; font-size: 19px; line-height: 1.6; font-weight: 400; color: rgba(248,250,252,0.9); max-width: 30em; }
 .tn-stage-grid .intro { margin: 16px 0 0; font-size: 16px; line-height: 1.7; font-weight: 300; color: rgba(248,250,252,0.7); max-width: 32em; }
 .tn-stage-img { position: relative; }
-.tn-stage-img img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.tn-stage-img img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
 .tn-stage-img::after { content: ""; position: absolute; left: -14px; bottom: -14px; width: 42%; height: 6px; background: var(--tone); }
 
 .tn-signs { background: #FFFFFF; border-bottom: 1px solid var(--rule); }

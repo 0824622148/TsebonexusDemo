@@ -49,7 +49,7 @@ styled by `insights/article.css` + `solutions/solutions.css`:
   `?stage=start|optimise|integrate` preselects the stage.
 
 The stage colours are three steps of the brand teal (`.stage-start` / `.stage-optimise` / `.stage-integrate` in
-`solutions.css`). Images: `uploads/growth-hero.jpg`, `uploads/stage-*.jpg`. The home page has a `#solutions` section,
+`solutions.css`). Images reuse the existing `uploads/` photos (advisory-conversation, working-on-laptop, team-meeting-standing, upward-architecture). The home page has a `#solutions` section,
 and every nav/footer has a "Solutions" link. "Contact" now goes to `/contact/`.
 
 ## Insights articles
