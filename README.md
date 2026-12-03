@@ -15,8 +15,15 @@ npm install
 npm run serve          # http://localhost:3000 — static preview of ./site
 ```
 
-Edit `site/index.html` directly. The nav, hero and CTA "Free Risk Assessment" buttons link to
-`./assessment/`. Contact details (`tel:` / `mailto:`) live in the line under the CTA heading and the footer.
+Edit `site/index.html` directly. The site is positioned as a technology partner (Start · Optimise · Integrate), with
+security built into every stage. The home page runs: hero → What we do (the three pathways) → Our approach → Security,
+built in (with the partner strip) → Industries → Insights → final CTA. The main call to action site-wide, including the nav
+button, is "Find your business stage" (`./solutions/find-your-stage/`). The Cyber Risk Assessment (`./assessment/`) is
+linked from the security section, the final CTA, the security cards on the pathway pages and the security articles.
+Contact details (`tel:` / `mailto:`) are in the line under the CTA and in the footer.
+
+The partner strip ("Trusted technology partners") currently has the four security vendors. Add new partners' logos to
+`site/assets/` and add a `.tn-partner` block for each.
 
 ## Cyber Risk Assessment
 
