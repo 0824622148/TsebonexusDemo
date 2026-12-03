@@ -126,6 +126,8 @@ img { display: block; max-width: 100%; }
 .tn-footer .contact { margin-left: auto; display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
 .tn-footer .contact a { font-size: 13.5px; font-weight: 600; color: var(--teal); }
 .tn-footer .legal { margin-top: 36px; padding-top: 22px; border-top: 1px solid rgba(248,250,252,0.12); display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; font-size: 12.5px; color: rgba(248,250,252,0.6); }
+.tn-footer .legal a { margin-left: 14px; color: rgba(248,250,252,0.85); border-bottom: 1px solid rgba(111,216,223,0.5); }
+.tn-footer .legal a:hover { color: var(--teal); }
 
 /* ── Mobile / tablet ── */
 @media (max-width: 900px) {
