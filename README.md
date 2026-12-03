@@ -59,6 +59,13 @@ The stage colours are three steps of the brand teal (`.stage-start` / `.stage-op
 `solutions.css`). Images reuse the existing `uploads/` photos (advisory-conversation, working-on-laptop, team-meeting-standing, upward-architecture). The home page has a `#solutions` section,
 and every nav/footer has a "Solutions" link. "Contact" now goes to `/contact/`.
 
+## Privacy notice
+
+`site/privacy/index.html` is the client's POPIA privacy notice (supplied as `privacy-notice.doc`, an HTML file,
+generated with popiacheck.co.za). The wording is theirs; edit it in place and change the "Last updated" date. Every
+footer links to it ("Privacy notice" next to the copyright line), and so do the consent checkboxes on the contact
+form and the Cyber Risk Assessment.
+
 ## Insights articles
 
 Articles live at `site/insights/<slug>/index.html` with a listing at `site/insights/index.html`; all share
